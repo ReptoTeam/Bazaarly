@@ -90,7 +90,7 @@ const Header = () => {
             <div className='md-lg:w-full w-3/12 md-lg:pt-4'>
               <div className='flex justify-between items-center'>
                 <Link to='/'>
-                  <img src='http://localhost:3000/images/logo.png' alt='' />
+                  <img className='w-[236px] h-[76px]' src='http://localhost:3000/images/logo.png' alt='Bazaarly' />
                 </Link>
                 <div className='justify-center items-center w-[30px] h-[30px]
                 bg-white text-slate-600 border border-slate-600 rounded-sm 
@@ -156,7 +156,7 @@ const Header = () => {
             overflow-y-auto bg-white h-screen py-6 px-8`}>
             <div className='flex justify-start flex-col gap-6'>
               <Link to='/'>
-                <img src='http://localhost:3000/images/logo.png' alt='' />
+                <img className='w-[236px] h-[76px]' src='http://localhost:3000/images/logo.png' alt='Bazaarly' />
               </Link>
               <div className='flex justify-start items-center gap-10'>
                 <div className='flex group cursor-pointer text-slate-800 text-sm justify-center items-center gap-1 relative
